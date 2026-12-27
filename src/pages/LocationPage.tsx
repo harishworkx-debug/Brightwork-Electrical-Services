@@ -12,6 +12,7 @@ import { locationsBySlug } from '@/data/locations';
 import { locations } from '@/data/locations';
 import { services } from '@/data/services';
 import { site } from '@/data/site';
+import { breadcrumbSchema } from '@/data/schema';
 
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   Home, Wrench, Zap, Cable, Plug, ToggleLeft, Lightbulb,
@@ -90,7 +91,13 @@ export default function LocationPage() {
         description={location.metaDescription}
         canonical={`${site.domain}/${location.slug}`}
         ogImage={location.heroImage}
-        schema={locationSchema(location)}
+        schema={[
+          ...locationSchema(location),
+          breadcrumbSchema([
+            { name: 'Home', url: site.domain },
+            { name: `${location.city}, ${location.state}`, url: `${site.domain}/${location.slug}` },
+          ]),
+        ]}
       />
 
       <PageHero

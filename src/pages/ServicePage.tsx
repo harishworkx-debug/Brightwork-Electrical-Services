@@ -11,7 +11,7 @@ import FAQAccordion from '@/components/FAQAccordion';
 import { servicesBySlug } from '@/data/services';
 import { services } from '@/data/services';
 import { site } from '@/data/site';
-import { serviceSchema, faqSchema, localBusinessSchema } from '@/data/schema';
+import { serviceSchema, faqSchema, localBusinessSchema, breadcrumbSchema } from '@/data/schema';
 
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   Home, Wrench, Zap, Cable, Plug, ToggleLeft, Lightbulb,
@@ -35,7 +35,15 @@ export default function ServicePage() {
         description={service.metaDescription}
         canonical={`${site.domain}/${service.slug}`}
         ogImage={service.heroImage}
-        schema={[localBusinessSchema, serviceSchema(service.slug), faqSchema(service.faqs)].filter(Boolean)}
+        schema={[
+          localBusinessSchema,
+          serviceSchema(service.slug),
+          faqSchema(service.faqs),
+          breadcrumbSchema([
+            { name: 'Home', url: site.domain },
+            { name: service.shortTitle, url: `${site.domain}/${service.slug}` },
+          ]),
+        ].filter(Boolean)}
       />
 
       <PageHero

@@ -399,17 +399,17 @@ export const services: Service[] = [
   },
   {
     slug: 'residential-wiring-denver-co',
-    title: 'Residential Wiring Denver CO',
-    shortTitle: 'Residential Wiring',
-    h1: 'Residential Wiring in Denver, CO',
-    metaTitle: 'Residential Wiring Denver, CO | Rewiring & New Wiring | Brightwork Electrical',
+    title: 'Electrical Rewiring Denver CO',
+    shortTitle: 'Electrical Rewiring',
+    h1: 'Professional Home Electrical Rewiring in Denver, CO',
+    metaTitle: 'Electrical Rewiring Denver, CO | Home Wiring Services',
     metaDescription:
-      'Professional residential wiring in Denver, CO. Whole-home rewiring, new construction wiring, and wiring repair from Brightwork Electrical Services. Call 303-879-1513.',
+      'Professional home electrical rewiring in Denver, CO. Knob-and-tube wiring replacement, aluminum wiring remediation, and partial or complete home rewiring. Call Brightwork Electrical at 303-879-1513.',
     heroImage:
       'https://images.pexels.com/photos/3614763/pexels-photo-3614763.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
     heroAlt: 'Close-up of exposed electric wiring being installed during home renovation',
     icon: 'Cable',
-    primaryKeyword: 'residential wiring Denver',
+    primaryKeyword: 'electrical rewiring Denver CO',
     searchIntent: 'Homeowner who needs wiring work — rewiring old home, wiring new addition/basement, or replacing hazardous wiring types',
     intro:
       'Wiring is the foundation of your home\'s electrical system. Whether you need whole-home rewiring or new wiring for an addition, Brightwork Electrical Services provides expert residential wiring in Denver, CO.',
@@ -464,16 +464,20 @@ export const services: Service[] = [
     ],
     details: [
       {
-        heading: 'Whole-Home Rewiring',
-        body: 'If your Denver home has knob-and-tube wiring, aluminum wiring, or wiring that is more than 40 years old, whole-home rewiring may be the safest option. We remove old wiring and install modern Romex throughout your home, circuit by circuit. While this is a significant project, we work efficiently and cleanly to minimize disruption — most homes can be completely rewired in a few days.',
+        heading: 'Signs Your Home May Need Rewiring',
+        body: 'Common warning signs include flickering or dimming lights, frequently tripping breakers, warm or discolored outlets, buzzing sounds from switches, or ungrounded two-prong outlets. If your Denver home is over 40 years old and still has original wiring, an electrical inspection can determine whether partial or complete rewiring is needed.',
       },
       {
-        heading: 'Wiring for Additions and Remodels',
-        body: 'Adding a room, finishing a basement, or remodeling a kitchen? We handle all the electrical wiring for your project, from rough-in to final outlets and switches. We coordinate with your contractor and ensure all wiring meets code and supports your planned electrical usage.',
+        heading: 'Knob-and-Tube Wiring Replacement',
+        body: 'Many historic Denver homes still contain active knob-and-tube wiring, which lacks a ground wire and often has brittle, deteriorating insulation. We safely replace knob-and-tube circuits with modern grounded copper wiring while minimizing disruption to plaster and finished walls.',
       },
       {
-        heading: 'Aluminum Wiring Remediation',
-        body: 'Homes built in the 1960s and 70s often have aluminum wiring, which is a known fire hazard at connection points. We can remediate aluminum wiring by replacing it with copper or installing approved connectors at every device. If your home has aluminum wiring, call us at 303-879-1513 for an assessment.',
+        heading: 'Aluminum Wiring and Older Electrical Systems',
+        body: 'Homes built in the 1960s and 1970s often used aluminum branch-circuit wiring, which can loosen and overheat at outlet and switch connections. We provide both full copper rewiring and approved AlumiConn/COPALUM remediation to bring older electrical systems up to modern safety standards.',
+      },
+      {
+        heading: 'Partial vs. Complete Home Rewiring & Applicable Codes',
+        body: 'Not every home requires a full rewire at once. We handle targeted circuit rewiring for kitchens, bathrooms, and basement remodels as well as complete whole-home rewiring. All work is permitted, inspected, and completed in full compliance with current National Electrical Code (NEC) and local Denver requirements.',
       },
     ],
     faqs: [
@@ -1227,17 +1231,17 @@ export const services: Service[] = [
   },
   {
     slug: 'surge-protection-denver-co',
-    title: 'Surge Protection Denver CO',
+    title: 'Whole Home Surge Protection Denver CO',
     shortTitle: 'Surge Protection',
-    h1: 'Surge Protection in Denver, CO',
-    metaTitle: 'Surge Protection Denver, CO | Whole-House Surge Protectors | Brightwork Electrical',
+    h1: 'Whole-Home Surge Protection Services in Denver, CO',
+    metaTitle: 'Whole Home Surge Protection Denver, CO | Brightwork Electrical',
     metaDescription:
-      'Whole-house surge protection in Denver, CO. Protect your appliances, electronics, and HVAC from power surges. Call Brightwork Electrical Services at 303-879-1513.',
+      'Protect your home\'s electrical equipment with professional whole-home surge protection in Denver, CO. Contact Brightwork Electrical to discuss your options and request an estimate.',
     heroImage:
       'https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
     heroAlt: 'Electrician working on a circuit breaker panel with colorful wires',
     icon: 'Shield',
-    primaryKeyword: 'whole house surge protector Denver',
+    primaryKeyword: 'whole home surge protection Denver CO',
     searchIntent: 'Homeowner who wants to protect their home from power surges — often motivated by storm damage, new electronics, or insurance requirements',
     intro:
       'Power surges can destroy your appliances, electronics, and HVAC equipment in an instant. Brightwork Electrical Services installs whole-house surge protection in Denver, CO homes.',
@@ -1292,34 +1296,46 @@ export const services: Service[] = [
     ],
     details: [
       {
-        heading: 'Whole-House vs. Power Strips',
-        body: 'Power strip surge protectors only protect the devices plugged into them, and they don\'t handle large surges. A whole-house surge protector installs at your electrical panel and protects every circuit — your HVAC, refrigerator, oven, washer, dryer, and everything else that can\'t be plugged into a power strip. For complete protection, use both: whole-house for the big surges, and point-of-use protectors for sensitive electronics.',
+        heading: 'What Is Whole-Home Surge Protection?',
+        body: 'A whole-home surge protector is a hardwired device installed directly at your main electrical panel. It monitors incoming voltage and diverts dangerous excess electrical energy safely to the ground before it can travel through your home\'s circuits and damage appliances, HVAC systems, or electronics.',
       },
       {
-        heading: 'Colorado Lightning and Surges',
-        body: 'Colorado is one of the most lightning-prone states in the country. A nearby lightning strike can send a massive surge through power lines into your home. While no surge protector can guarantee protection against a direct strike, a whole-house surge protector significantly reduces the risk of damage from nearby strikes and utility surges.',
+        heading: 'Why Homes in Colorado Need Electrical Surge Protection',
+        body: 'Colorado experiences frequent summer thunderstorms, utility grid switching, and heavy HVAC cycling. Even small, repeated voltage spikes degrade sensitive circuit boards in modern refrigerators, furnaces, smart TVs, and EV chargers over time. Whole-home surge protection provides a critical first line of defense.',
       },
       {
-        heading: 'Surge Protector Replacement',
-        body: 'Surge protectors have a finite lifespan — they absorb surges over time and eventually need replacement. Most whole-house surge protectors last 3 to 5 years, depending on the number and severity of surges they\'ve handled. We recommend periodic testing and replacement when the indicator light shows the device has reached capacity.',
+        heading: 'Whole-Home vs. Plug-In Surge Protectors',
+        body: 'Plug-in power strips only protect devices plugged into them and cannot handle large external surges. A whole-home surge protector installs at your electrical panel and protects every circuit — including hardwired equipment like your HVAC, oven, and water heater. For complete protection, pair a panel-mounted unit with point-of-use surge protectors for sensitive electronics.',
+      },
+      {
+        heading: 'Electrical Panel Surge Protector Installation & Signs You Need One',
+        body: 'If you have recently upgraded appliances, installed an EV charger, experienced flickering lights during storms, or noticed tripped breakers after utility outages, your home may need surge protection. We mount the device at your panel, connect it to a dedicated breaker or main bus, and verify proper grounding.',
+      },
+      {
+        heading: 'When Should You Replace a Surge Protector?',
+        body: 'Surge protectors have a finite lifespan because they absorb surges over time. Most whole-home units last 3 to 5 years depending on the number and severity of surges they absorb. If the status indicator light goes out or turns red, it is time to have a licensed electrician inspect and replace the unit.',
       },
     ],
     faqs: [
       {
-        q: 'How much does whole-house surge protection cost?',
-        a: 'Whole-house surge protector installation is one of the most affordable electrical upgrades you can make. The cost includes the device and installation at your panel. Call 303-879-1513 for a quote.',
+        q: 'What does whole-home surge protection do?',
+        a: 'It intercepts sudden voltage spikes entering your home through the main electrical service and diverts excess energy safely to ground, protecting every circuit, outlet, and hardwired appliance in your home.',
       },
       {
-        q: 'Will a whole-house surge protector protect against lightning?',
-        a: 'A whole-house surge protector provides significant protection against surges from nearby lightning strikes and utility switching. No device can fully protect against a direct lightning strike, but whole-house protection dramatically reduces the risk of damage.',
+        q: 'Can a surge protector be installed in an existing electrical panel?',
+        a: 'Yes. In most cases, a whole-home surge protector can be installed directly into or next to your existing electrical panel, provided there is available breaker space and proper grounding.',
       },
       {
-        q: 'Do I still need power strip surge protectors?',
-        a: 'Yes, for the best protection, use both. A whole-house protector handles large external surges. Point-of-use protectors (quality power strips) handle smaller surges and provide additional protection for sensitive electronics like computers and TVs.',
+        q: 'Does whole-home surge protection protect appliances?',
+        a: 'Yes. Unlike plug-in power strips, a panel-mounted surge protector shields hardwired and major appliances including your HVAC system, refrigerator, washer, dryer, oven, and smart home equipment.',
       },
       {
-        q: 'How long does a whole-house surge protector last?',
-        a: 'Most whole-house surge protectors last 3 to 5 years, depending on the number and size of surges they absorb. Many units have an indicator light that shows when the device needs replacement.',
+        q: 'How long does surge protection installation take?',
+        a: 'Most whole-home surge protector installations take about 1 to 2 hours, including panel inspection, mounting, wiring, grounding verification, and testing.',
+      },
+      {
+        q: 'Do I need a licensed electrician to install a surge protector?',
+        a: 'Yes. Installing a whole-home surge protector requires working inside the main electrical panel with live service conductors. A licensed electrician ensures proper sizing, NEC code compliance, and safe grounding.',
       },
     ],
     galleryImages: [
@@ -1338,7 +1354,7 @@ export const services: Service[] = [
     ],
     relatedServices: [
       { slug: 'electrical-panel-upgrade-denver-co', context: 'Surge protectors install at the panel \u2014 if yours needs upgrading, see our panel upgrade service.' },
-      { slug: 'generator-electrical-service-denver-co', context: 'Protect your backup power system too \u2014 see our generator electrical service.' },
+      { slug: 'electrical-inspection-denver-co', context: 'Want to verify your grounding and panel readiness? Schedule an electrical safety inspection.' },
       { slug: 'electrical-repair-denver-co', context: 'Already experienced surge damage? Our repair service can fix damaged components.' },
     ],
   },

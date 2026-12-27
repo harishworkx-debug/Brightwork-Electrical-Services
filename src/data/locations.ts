@@ -126,8 +126,8 @@ export const locations: LocationData[] = [
     fullName: 'Lakewood, Colorado',
     metaTitle: 'Electrician Lakewood, CO | Brightwork Electrical Services',
     metaDescription:
-      'Electrician in Lakewood, CO. Residential electrical repairs, panel upgrades, lighting installation, wiring, and EV chargers from Brightwork Electrical Services. Call 303-879-1513.',
-    h1: 'Electrician in Lakewood, CO',
+      'Professional electrical services in Lakewood, CO. Residential repairs, panel upgrades, home rewiring, lighting, EV chargers, and safety inspections. Call Brightwork Electrical at 303-879-1513.',
+    h1: 'Professional Electrical Services in Lakewood, CO',
     heroImage: 'https://images.pexels.com/photos/2079234/pexels-photo-2079234.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
     heroAlt: 'Residential street in Lakewood, Colorado with mature trees and mountain backdrop',
     intro:
@@ -185,10 +185,12 @@ export const locations: LocationData[] = [
       },
     ],
     featuredServices: [
-      { serviceSlug: 'residential-wiring-denver-co', reason: 'Lakewood\'s 1950s–1970s homes frequently need complete rewiring or aluminum wiring remediation' },
-      { serviceSlug: 'electrical-panel-upgrade-denver-co', reason: 'Many Lakewood homes still run on original 60- or 100-amp panels' },
+      { serviceSlug: 'electrical-repair-denver-co', reason: 'Fast diagnosis and repair for outlets, breakers, and residential troubleshooting in Lakewood' },
       { serviceSlug: 'lighting-installation-denver-co', reason: 'Popular upgrade in Applewood and Belmar area mid-century homes' },
+      { serviceSlug: 'electrical-panel-upgrade-denver-co', reason: 'Many Lakewood homes still run on original 60- or 100-amp panels' },
+      { serviceSlug: 'residential-wiring-denver-co', reason: 'Lakewood\'s 1950s–1970s homes frequently need complete rewiring or aluminum wiring remediation' },
       { serviceSlug: 'ev-charger-installation-denver-co', reason: 'Growing demand in Lakewood\'s newer infill communities' },
+      { serviceSlug: 'electrical-inspection-denver-co', reason: 'Thorough electrical safety inspections for older Lakewood homes and real estate transactions' },
     ],
   },
   {
